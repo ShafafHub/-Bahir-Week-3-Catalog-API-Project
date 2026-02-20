@@ -1,4 +1,4 @@
-#  Catalog API Project
+Catalog API Project
 
 A robust and lightweight RESTful API for managing a product catalog and categories, built with **Node.js** and **Express.js**.
 
@@ -12,7 +12,7 @@ A robust and lightweight RESTful API for managing a product catalog and categori
 
 ---
 
-##  Installation & Setup
+## Installation & Setup
 
 ### 1. Clone or Download
 
@@ -23,24 +23,14 @@ project root directory (`/w3`).
 Run the following command to install Express and other required packages:
 
 ```bash
-pnpm install
- Run the Server
-        Start the development server:
-pnpm start
-  Testing the API
-  pnpm test
-web browser
-we can see products by catagories and product
-http://localhost:3000/products=====all products
-http://localhost:3000/categories/c1/products===== by categories
-Server start 
+Server start
 PNPM install
 PNPM start
-web browser 
-http://localhost:3000/products=====all products 
-http://localhost:3000/categories/c1/products===== by categories 
+web browser
+http://localhost:3000/products=====all products
+http://localhost:3000/categories/c1/products===== by categories
 
-PRODUCT commands 
+PRODUCT commands
 (Post)
 $body = @{
     name = "ّIphone"
@@ -65,12 +55,14 @@ Invoke-RestMethod -Uri "http://localhost:3000/products/p6" -Method Put -Body $up
 Invoke-RestMethod -Uri "http://localhost:3000/products/p123" -Method Delete
 
 catgories commads
-(post) 
+(post)
 Invoke-RestMethod -Method Post -Uri "http://localhost:3000/categories" `
 -ContentType "application/json" `
 -Body '{"name": "Gaming"}'
+
 (Get )
 Invoke-RestMethod -Method Get -Uri "http://localhost:3000/categories/c1"
+
 (DELETe)
 Invoke-RestMethod -Method Delete -Uri "http://localhost:3000/categories/c1"
 
@@ -86,3 +78,8 @@ src/lib/validate.js: Logic for validating incoming request bodies.
 data/: JSON files acting as the database.
 tests/: Automated test scripts.
 ```
+
+# ‌Bahir Week-3 Catalog API Project
+
+video of project
+https://github.com/ShafafHub/-Bahir-Week-3-Catalog-API-Project/pull/1
