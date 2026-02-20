@@ -2,7 +2,7 @@
 
 A robust and lightweight RESTful API for managing a product catalog and categories, built with **Node.js** and **Express.js**.
 
-## ✨ Features
+## Features
 
 - **Full CRUD**: Create, Read, Update, and Delete products and categories.
 - **Data Persistence**: Uses local JSON files to store data permanently.
@@ -12,7 +12,7 @@ A robust and lightweight RESTful API for managing a product catalog and categori
 
 ---
 
-## 🛠 Installation & Setup
+##  Installation & Setup
 
 ### 1. Clone or Download
 
@@ -33,6 +33,46 @@ web browser
 we can see products by catagories and product
 http://localhost:3000/products=====all products
 http://localhost:3000/categories/c1/products===== by categories
+Server start 
+PNPM install
+PNPM start
+web browser 
+http://localhost:3000/products=====all products 
+http://localhost:3000/categories/c1/products===== by categories 
+
+PRODUCT commands 
+(Post)
+$body = @{
+    name = "ّIphone"
+    price = 1500
+    categoryId = "c1"
+} | ConvertTo-Json
+
+Invoke-RestMethod -Uri "http://localhost:3000/products" -Method Post -Body $body -ContentType "application/json"
+
+(GET)
+ Invoke-RestMethod -Uri "http://localhost:3000/products?limit=5" -Method Get
+(PUT)
+$updateData = @{
+    name = "SAMSUNG S21"
+    price = 22000000
+    categoryId = "c1" # ا
+} | ConvertTo-Json
+
+Invoke-RestMethod -Uri "http://localhost:3000/products/p6" -Method Put -Body $updateData -ContentType "application/json"
+
+(Delete)
+Invoke-RestMethod -Uri "http://localhost:3000/products/p123" -Method Delete
+
+catgories commads
+(post) 
+Invoke-RestMethod -Method Post -Uri "http://localhost:3000/categories" `
+-ContentType "application/json" `
+-Body '{"name": "Gaming"}'
+(Get )
+Invoke-RestMethod -Method Get -Uri "http://localhost:3000/categories/c1"
+(DELETe)
+Invoke-RestMethod -Method Delete -Uri "http://localhost:3000/categories/c1"
 
 Invoke-RestMethod -Method Get -Uri "http://localhost:3000/products"
 Invoke-RestMethod -Method Post -Uri "http://localhost:3000/products" `
