@@ -1,4 +1,4 @@
-# 🛒 Catalog API Project
+#  Catalog API Project
 
 A robust and lightweight RESTful API for managing a product catalog and categories, built with **Node.js** and **Express.js**.
 
