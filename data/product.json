@@ -1,0 +1,38 @@
+[
+  {
+    "id": "p1",
+    "name": "iPhone 15 Pro",
+    "price": 999,
+    "categoryId": "c1"
+  },
+  {
+    "id": "p2",
+    "name": "MacBook Air M2",
+    "price": 1199,
+    "categoryId": "c1"
+  },
+  {
+    "id": "p3",
+    "name": "Sony WH-1000XM5",
+    "price": 350,
+    "categoryId": "c2"
+  },
+  {
+    "id": "p5",
+    "name": "Galaxy cover S23",
+    "price": 200,
+    "categoryId": "c3"
+  },
+  {
+    "id": "p6",
+    "name": "Samsung Galaxy S23",
+    "price": 6000,
+    "categoryId": "c2"
+  },
+  {
+    "id": "p7",
+    "name": "Samsung headphone",
+    "price": 799,
+    "categoryId": "c3"
+  }
+]
